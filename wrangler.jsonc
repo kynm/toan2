@@ -1,1 +1,1 @@
-{"name":"easymath2","compatibility_date":"2026-12-01","assets":{"directory":"./public"}}
+{"name":"easymath2","compatibility_date":"2026-12-01","assets":{"directory":"./public","not_found_handling":"single-page-application"}}
